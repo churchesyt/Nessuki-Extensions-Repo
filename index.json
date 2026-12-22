@@ -26,6 +26,26 @@
             "homeUrl": "https://hentaihaven.xxx"
           }
         ]
+      },
+      {
+        "name": "Rule34Video",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/apk/aniyomi-en.rule34video-v16.13.apk",
+          "iconUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/icon/eu.kanade.tachiyomi.animeextension.en.rule34video.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "13",
+        "versionName": "16.13",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9212790518101043860",
+            "name": "Rule34Video",
+            "language": "en",
+            "homeUrl": "https://rule34video.com"
+          }
+        ]
       }
     ]
   }
