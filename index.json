@@ -8,6 +8,26 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "PimpBunny",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.pimpbunny",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/apk/aniyomi-all.pimpbunny-v16.17.apk",
+          "iconUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/icon/eu.kanade.tachiyomi.animeextension.all.pimpbunny.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "17",
+        "versionName": "16.17",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3900235595177455249",
+            "name": "PimpBunny",
+            "language": "all",
+            "homeUrl": "https://pimpbunny.com"
+          }
+        ]
+      },
+      {
         "name": "HentaiHaven",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
         "resources": {
