@@ -11,12 +11,12 @@
         "name": "PimpBunny",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.pimpbunny",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/apk/aniyomi-all.pimpbunny-v16.17.apk",
+          "apkUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/apk/aniyomi-all.pimpbunny-v16.18.apk",
           "iconUrl": "https://raw.githubusercontent.com/churchesyt/Nessuki-Extensions-Repo/main/icon/eu.kanade.tachiyomi.animeextension.all.pimpbunny.png"
         },
         "extensionLib": "16",
-        "versionCode": "17",
-        "versionName": "16.17",
+        "versionCode": "18",
+        "versionName": "16.18",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
